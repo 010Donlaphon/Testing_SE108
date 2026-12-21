@@ -10,4 +10,6 @@ jobs:
           distribution: temurin
           java-version: '21'
           cache: maven
-      - run: cd junit-demo mvn -B test
+      - name: Run Maven tests
+        working-directory: junit-demo
+        run: mvn -B test
